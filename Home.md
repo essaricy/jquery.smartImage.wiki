@@ -3,7 +3,10 @@ This plugin is mostly useful when you want to show an image on the webpage which
 
 # Installation
 Include jquery.smartImage plugin
+
     <script type="text/javascript" src="js/jquery.smartImage.min.js"></script>
+
+Invoke jquery.smartImage plugin on your image using selector.
 
     $('#myImage').smartImage({
 	"load-image": 'images/available.jpg',
