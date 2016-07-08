@@ -32,5 +32,8 @@ Delay in milli-seconds for each retry. Default value is 0, which means no delay.
 ### retry-max (Optional)
 Maximum number of attempts to load the image. If reached, it will stop retrying and will load the error-image.
 
+# Debugging
+Look in the browser console for any errors reported by this plugin
+
 # License
 This is licensed under the Apache License, Version 2.0: http://www.apache.org/licenses/LICENSE-2.0
